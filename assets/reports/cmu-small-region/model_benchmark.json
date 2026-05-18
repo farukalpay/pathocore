@@ -1,0 +1,112 @@
+{
+  "generated_by": "scripts/benchmark_models.py",
+  "slide": {
+    "slide": "/Users/farukalpay/Documents/GitHub/pathocore/.pathocore/testdata/CMU-1-Small-Region.svs",
+    "vendor": "aperio",
+    "dimensions": [
+      2220,
+      2967
+    ],
+    "level_count": 1,
+    "selected_tiles": 4,
+    "candidate_tiles": 16,
+    "tile_size": 224,
+    "mean_selected_tissue_coverage": 0.9118004623724489
+  },
+  "results": [
+    {
+      "model": "virchow",
+      "display_name": "Virchow",
+      "artifact": "/Users/farukalpay/Documents/GitHub/pathocore/models/virchow/weights/model.safetensors",
+      "artifact_size_bytes": 2524960072,
+      "embedding_policy": "class token + mean patch token",
+      "status": "ok",
+      "device": "mps",
+      "tile_count": 4,
+      "model_load_seconds": 4.914469250012189,
+      "inference_seconds": 0.4066562080406584,
+      "seconds_per_tile": 0.1016640520101646,
+      "tiles_per_second": 9.836318543549865,
+      "embedding_dim": 2560,
+      "embedding_mean": 0.002663747174665332,
+      "embedding_std": 0.8119286894798279,
+      "tile_scores": [
+        {
+          "x": 1330,
+          "y": 914,
+          "tissue_coverage": 0.9845742984693877,
+          "embedding_norm": 42.45389938354492,
+          "relative_score": 1.0
+        },
+        {
+          "x": 665,
+          "y": 2743,
+          "tissue_coverage": 0.9507334183673469,
+          "embedding_norm": 40.1491584777832,
+          "relative_score": 0.0
+        },
+        {
+          "x": 1330,
+          "y": 2743,
+          "tissue_coverage": 0.9014867665816326,
+          "embedding_norm": 41.118648529052734,
+          "relative_score": 0.42065033316612244
+        },
+        {
+          "x": 1330,
+          "y": 1828,
+          "tissue_coverage": 0.8104073660714286,
+          "embedding_norm": 40.56523132324219,
+          "relative_score": 0.18052911758422852
+        }
+      ]
+    },
+    {
+      "model": "phikon-v2",
+      "display_name": "Phikon-v2",
+      "artifact": "/Users/farukalpay/Documents/GitHub/pathocore/models/phikon-v2/weights/model.safetensors",
+      "artifact_size_bytes": 1213455560,
+      "embedding_policy": "pooled output or class token",
+      "status": "ok",
+      "device": "mps",
+      "tile_count": 4,
+      "model_load_seconds": 2.2844036250025965,
+      "inference_seconds": 0.14868912502424791,
+      "seconds_per_tile": 0.03717228125606198,
+      "tiles_per_second": 26.901765676189758,
+      "embedding_dim": 1024,
+      "embedding_mean": 0.0005110990023240447,
+      "embedding_std": 0.27767664194107056,
+      "tile_scores": [
+        {
+          "x": 1330,
+          "y": 914,
+          "tissue_coverage": 0.9845742984693877,
+          "embedding_norm": 8.375341415405273,
+          "relative_score": 0.0
+        },
+        {
+          "x": 665,
+          "y": 2743,
+          "tissue_coverage": 0.9507334183673469,
+          "embedding_norm": 9.06812858581543,
+          "relative_score": 0.9276678562164307
+        },
+        {
+          "x": 1330,
+          "y": 2743,
+          "tissue_coverage": 0.9014867665816326,
+          "embedding_norm": 9.122146606445312,
+          "relative_score": 1.0
+        },
+        {
+          "x": 1330,
+          "y": 1828,
+          "tissue_coverage": 0.8104073660714286,
+          "embedding_norm": 8.957091331481934,
+          "relative_score": 0.7789848446846008
+        }
+      ]
+    }
+  ]
+}

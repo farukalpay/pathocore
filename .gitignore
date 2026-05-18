@@ -1,0 +1,111 @@
+# macOS / Finder
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor / IDE state
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# CMake / native build products
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CTestTestfile.cmake
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+
+# Rust build products
+target/
+Cargo.lock.orig
+
+# Python helper state
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local runtime state
+.pathocore/
+cache/
+tmp/
+artifacts/
+runs/
+local-reports/
+
+# Whole-slide image and dataset caches
+data/
+datasets/
+slides/
+benchmarks/**/slides/
+benchmarks/**/results/
+*.svs
+*.scn
+*.ndpi
+*.mrxs
+*.vms
+*.vmu
+*.bif
+*.tif
+*.tiff
+*.dicom
+*.dcm
+
+# Hugging Face / model caches
+.cache/
+.huggingface/
+models/**/weights/
+models/**/*.onnx
+models/**/*.mlpackage/
+models/**/*.mlmodel
+models/**/*.mlmodelc/
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+models/**/*.pkl
+models/**/*.pickle
+
+# Generated benchmark scratch output
+assets/figures/*.ppm
+assets/reports/**/*.ppm
+benchmarks/**/*.jsonl
+benchmarks/**/*.parquet
+benchmarks/**/*.arrow
+
+# Environment files and secrets
+.env
+.env.*
+*.pem
+*.key
+*.token

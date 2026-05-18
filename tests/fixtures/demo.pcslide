@@ -1,0 +1,7 @@
+# PathoCore deterministic demo slide fixture.
+width=4096
+height=3072
+levels=5
+mpp_x=0.5
+mpp_y=0.5
+objective_power=20
